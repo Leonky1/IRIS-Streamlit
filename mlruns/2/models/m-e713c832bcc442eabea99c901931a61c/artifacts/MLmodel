@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/ferdi/Downloads/Chrome/Streamlit Cloud Ready Code/mlruns/2/models/m-e713c832bcc442eabea99c901931a61c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-e713c832bcc442eabea99c901931a61c
+model_size_bytes: 134665
+model_uuid: m-e713c832bcc442eabea99c901931a61c
+prompts: null
+run_id: 548e3b6c1afd45de80e538b295cbadbb
+utc_time_created: '2026-03-10 08:39:43.881241'
